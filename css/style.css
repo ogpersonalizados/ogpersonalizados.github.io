@@ -1046,15 +1046,17 @@ white-space: nowrap;
 /* Fio superior */
 
 .og-fio-natal {
-    position: absolute;
-    top: -12px;
-    left: -2%;
-    width: 104%;
-    height: 55px;
-    border-bottom: 2px solid rgba(180, 180, 180, 0.55);
-    border-radius: 0 0 50% 50%;
-    transform: rotate(1deg);
+  position: absolute;
+  top: -8px;
+  left: -2%;
+  width: 104%;
+  height: 35px;
+  border-bottom: 2px solid rgba(180, 180, 180, 0.55);
+  border-radius: 0 0 50% 50%;
+  transform: rotate(0deg);
 }
+
+
 
 /* Lâmpadas */
 
@@ -1145,6 +1147,16 @@ white-space: nowrap;
     .og-fio-natal {
         height: 45px;
     }
+
+    
+    /* Ajuste do fio natalino no mobile */
+    .og-fio-natal {
+  top: -5px;
+  left: -5%;
+  width: 110%;
+  height: 30px;
+  transform: rotate(0deg);
+}
 }
 
 /* ===== FIM LUZES DE NATAL ===== */
@@ -1176,15 +1188,14 @@ header .og-luzes-natal {
 /* Fio */
 header .og-fio-natal {
   position: absolute;
-  top: -12px;
+  top: -8px;
   left: -2%;
   width: 104%;
-  height: 55px;
+  height: 35px;
   border-bottom: 2px solid rgba(180, 180, 180, 0.55);
   border-radius: 0 0 50% 50%;
-  transform: rotate(1deg);
+  transform: rotate(0deg);
 }
-
 /* Lâmpadas */
 header .og-luz {
   position: relative;
@@ -1263,6 +1274,15 @@ header .luz-azul {
   header .og-fio-natal {
     height: 45px;
   }
+}
+
+/* Ajuste do fio natalino no mobile */
+header .og-fio-natal {
+  top: -5px;
+  left: -5%;
+  width: 110%;
+  height: 30px;
+  transform: rotate(0deg);
 }
 
 /* Ajuste da posição do logo no mobile */
