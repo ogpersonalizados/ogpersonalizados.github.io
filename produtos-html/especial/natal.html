@@ -377,6 +377,115 @@
 
         }
 
+        /* ===== LUZES DE NATAL OG CRIATIVO ===== */
+
+.og-luzes-natal {
+    position: relative;
+    width: 100%;
+    height: 65px;
+    background: #123d2c;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 0 3%;
+    z-index: 1001;
+    pointer-events: none;
+}
+
+.og-fio-natal {
+    position: absolute;
+    top: -12px;
+    left: -2%;
+    width: 104%;
+    height: 55px;
+    border-bottom: 2px solid rgba(180, 180, 180, 0.55);
+    border-radius: 0 0 50% 50%;
+    transform: rotate(1deg);
+}
+
+.og-luz {
+    position: relative;
+    display: block;
+    width: 12px;
+    height: 18px;
+    margin-top: 27px;
+    border-radius: 45% 45% 50% 50%;
+    animation: og-piscar-natal 1.8s infinite ease-in-out;
+}
+
+.og-luz::before {
+    content: "";
+    position: absolute;
+    width: 7px;
+    height: 5px;
+    background: #777;
+    top: -4px;
+    left: 2.5px;
+    border-radius: 2px 2px 0 0;
+}
+
+.luz-vermelha {
+    background: #ff3030;
+    box-shadow: 0 0 7px #ff3030, 0 0 18px rgba(255,48,48,.8);
+    animation-delay: 0s;
+}
+
+.luz-verde {
+    background: #20e878;
+    box-shadow: 0 0 7px #20e878, 0 0 18px rgba(32,232,120,.8);
+    animation-delay: .4s;
+}
+
+.luz-dourada {
+    background: #ffd65a;
+    box-shadow: 0 0 7px #ffd65a, 0 0 18px rgba(255,214,90,.8);
+    animation-delay: .8s;
+}
+
+.luz-azul {
+    background: #42c9ff;
+    box-shadow: 0 0 7px #42c9ff, 0 0 18px rgba(66,201,255,.8);
+    animation-delay: 1.2s;
+}
+
+@keyframes og-piscar-natal {
+    0%, 100% {
+        opacity: .45;
+        filter: brightness(.7);
+        transform: scale(.85);
+    }
+
+    50% {
+        opacity: 1;
+        filter: brightness(1.5);
+        transform: scale(1.15);
+    }
+}
+
+@media (max-width: 600px) {
+    .og-luzes-natal {
+        height: 55px;
+        padding: 0 2%;
+    }
+
+    .og-luz {
+        width: 9px;
+        height: 14px;
+        margin-top: 24px;
+    }
+
+    .og-luz::before {
+        width: 6px;
+        left: 1.5px;
+    }
+
+    .og-fio-natal {
+        height: 45px;
+    }
+}
+
+/* ===== FIM LUZES DE NATAL ===== */
+
     </style>
 
 </head>
@@ -384,6 +493,25 @@
 <body>
 
     <!-- CABEÇALHO -->
+
+    <!-- ===== LUZES DE NATAL OG ===== -->
+<div class="og-luzes-natal" aria-hidden="true">
+    <div class="og-fio-natal"></div>
+
+    <span class="og-luz luz-vermelha"></span>
+    <span class="og-luz luz-verde"></span>
+    <span class="og-luz luz-dourada"></span>
+    <span class="og-luz luz-azul"></span>
+    <span class="og-luz luz-vermelha"></span>
+    <span class="og-luz luz-verde"></span>
+    <span class="og-luz luz-dourada"></span>
+    <span class="og-luz luz-azul"></span>
+    <span class="og-luz luz-vermelha"></span>
+    <span class="og-luz luz-verde"></span>
+    <span class="og-luz luz-dourada"></span>
+    <span class="og-luz luz-azul"></span>
+</div>
+<!-- ===== FIM LUZES DE NATAL ===== -->
 
     <div class="navbar-maes">
 
@@ -472,7 +600,7 @@
                     Kit com 5 unidades: R$ 25,00
                 </p>
 
-                <a href="https://wa.me/5535992660184?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Ornamento%20de%20Cristal%20de%20Natal."
+                <a href="https://wa.me/5539992462007?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Ornamento%20de%20Cristal%20de%20Natal."
                    target="_blank" rel="noopener noreferrer">
                     Fazer Pedido
                 </a>
@@ -507,7 +635,7 @@
                     Embalagem para presente inclusa.
                 </p>
 
-                <a href="https://wa.me/5535992660184?text=Ol%C3%A1!%20Tenho%20interesse%20na%20Caneca%20Mem%C3%B3rias."
+                <a href="https://wa.me/5539992462007?text=Ol%C3%A1!%20Tenho%20interesse%20na%20Caneca%20Mem%C3%B3rias."
                    target="_blank" rel="noopener noreferrer">
                     Fazer Pedido
                 </a>
@@ -542,7 +670,7 @@
                     Embalagem para presente inclusa.
                 </p>
 
-                <a href="https://wa.me/5535992660184?text=Ol%C3%A1!%20Tenho%20interesse%20na%20Petisqueira%20de%20Frios."
+                <a href="https://wa.me/5539992462007?text=Ol%C3%A1!%20Tenho%20interesse%20na%20Petisqueira%20de%20Frios."
                    target="_blank" rel="noopener noreferrer">
                     Fazer Pedido
                 </a>
@@ -582,7 +710,7 @@
                     Embalagem para presente inclusa.
                 </p>
 
-                <a href="https://wa.me/5535992660184?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Canecatone.%20Gostaria%20de%20conhecer%20os%20sabores."
+                <a href="https://wa.me/5539992462007?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Canecatone.%20Gostaria%20de%20conhecer%20os%20sabores."
                    target="_blank" rel="noopener noreferrer">
                     Fazer Pedido
                 </a>
@@ -617,7 +745,7 @@
         Embalagem para presente inclusa.
     </p>
 
-    <a href="https://wa.me/5535992660184?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Copo%20T%C3%A9rmico%20de%20475%20ml%20personalizado."
+    <a href="https://wa.me/5539992462007?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Copo%20T%C3%A9rmico%20de%20475%20ml%20personalizado."
        target="_blank" rel="noopener noreferrer">
         Fazer Pedido
     </a>
@@ -679,7 +807,7 @@
             Vamos preparar algo especial para você!
         </p>
 
-        <a href="https://wa.me/5535992660184?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20de%20Natal%20da%20OG%20Criativo%20e%20gostaria%20de%20fazer%20um%20pedido."
+        <a href="https://wa.me/5539992462007?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20de%20Natal%20da%20OG%20Criativo%20e%20gostaria%20de%20fazer%20um%20pedido."
            class="btn-primary"
            target="_blank"
            rel="noopener noreferrer">
@@ -701,7 +829,7 @@
 
         <div class="social-icons">
 
-            <a href="https://wa.me/5535992660184"
+            <a href="https://wa.me/5539992462007"
                target="_blank"
                rel="noopener noreferrer">
 
@@ -744,7 +872,7 @@
 
     <!-- WHATSAPP FLUTUANTE -->
 
-    <a href="https://wa.me/5535992660184?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20de%20Natal%20da%20OG%20Criativo."
+    <a href="https://wa.me/5539992462007?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20de%20Natal%20da%20OG%20Criativo."
        class="whatsapp-float"
        target="_blank"
        rel="noopener noreferrer">

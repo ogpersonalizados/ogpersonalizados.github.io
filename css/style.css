@@ -1027,6 +1027,128 @@ white-space: nowrap;
 
 /* ===== FIM EFEITO DOURADO ===== */
 
+/* ===== LUZES DE NATAL OG CRIATIVO ===== */
+
+.og-luzes-natal {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 75px;
+    z-index: 5;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 0 3%;
+    pointer-events: none;
+}
+
+/* Fio superior */
+
+.og-fio-natal {
+    position: absolute;
+    top: -12px;
+    left: -2%;
+    width: 104%;
+    height: 55px;
+    border-bottom: 2px solid rgba(180, 180, 180, 0.55);
+    border-radius: 0 0 50% 50%;
+    transform: rotate(1deg);
+}
+
+/* Lâmpadas */
+
+.og-luz {
+    position: relative;
+    display: block;
+    width: 12px;
+    height: 18px;
+    margin-top: 27px;
+    border-radius: 45% 45% 50% 50%;
+    animation: og-piscar-natal 1.8s infinite ease-in-out;
+}
+
+/* Pequeno encaixe da lâmpada */
+
+.og-luz::before {
+    content: "";
+    position: absolute;
+    width: 7px;
+    height: 5px;
+    background: #777;
+    top: -4px;
+    left: 2.5px;
+    border-radius: 2px 2px 0 0;
+}
+
+/* Cores */
+
+.luz-vermelha {
+    background: #ff3030;
+    box-shadow: 0 0 7px #ff3030, 0 0 18px rgba(255, 48, 48, 0.8);
+    animation-delay: 0s;
+}
+
+.luz-verde {
+    background: #20e878;
+    box-shadow: 0 0 7px #20e878, 0 0 18px rgba(32, 232, 120, 0.8);
+    animation-delay: 0.4s;
+}
+
+.luz-dourada {
+    background: #ffd65a;
+    box-shadow: 0 0 7px #ffd65a, 0 0 18px rgba(255, 214, 90, 0.8);
+    animation-delay: 0.8s;
+}
+
+.luz-azul {
+    background: #42c9ff;
+    box-shadow: 0 0 7px #42c9ff, 0 0 18px rgba(66, 201, 255, 0.8);
+    animation-delay: 1.2s;
+}
+
+/* Efeito de iluminação */
+
+@keyframes og-piscar-natal {
+    0%, 100% {
+        opacity: 0.45;
+        filter: brightness(0.7);
+        transform: scale(0.85);
+    }
+
+    50% {
+        opacity: 1;
+        filter: brightness(1.5);
+        transform: scale(1.15);
+    }
+}
+
+/* Ajuste para celulares */
+
+@media (max-width: 600px) {
+    .og-luzes-natal {
+        height: 60px;
+        padding: 0 2%;
+    }
+
+    .og-luz {
+        width: 9px;
+        height: 14px;
+        margin-top: 24px;
+    }
+
+    .og-luz::before {
+        width: 6px;
+        left: 1.5px;
+    }
+
+    .og-fio-natal {
+        height: 45px;
+    }
+}
+
+/* ===== FIM LUZES DE NATAL ===== */
+
 /* ===== FIM PRELOADER OG ===== */
 
 
