@@ -1290,6 +1290,19 @@ header .logo {
   transform: translateY(12px);
 }
 
+/* =========================================
+   BOTÃO VESTINDO A PALAVRA - MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+  .slide:not(.banner-data) .banner-content a[href*="vestindo-a-palavra"] {
+    font-size: 13px;
+    padding: 9px 18px;
+    transform: translateY(12px);
+  }
+
+}
 
 
 

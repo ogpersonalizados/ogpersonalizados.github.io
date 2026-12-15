@@ -1,0 +1,2128 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vestindo a Palavra | Camisetas Cristãs | OG Criativo</title>
+
+<meta name="description" content="Conheça Vestindo a Palavra, a coleção de camisetas cristãs da OG Criativo. Estampas com versículos bíblicos e mensagens de fé. Cada camiseta por R$ 69,90.">
+
+<meta name="theme-color" content="#080808">
+
+<link rel="icon" type="image/png" href="/assets/icons/favicon.png">
+
+<link rel="stylesheet" href="/css/style.css">
+
+<style>
+
+/* ==========================================
+RESET
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Poppins, sans-serif;
+    background: #080808;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ==========================================
+CORES
+========================================== */
+
+:root {
+    --dourado: #d4af37;
+    --dourado-claro: #e7c65b;
+    --fundo: #080808;
+    --fundo-card: #111;
+    --texto: #ccc;
+}
+
+/* ==========================================
+HERO
+========================================== */
+
+.hero {
+    min-height: 85vh;
+    position: relative;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(212,175,55,.13),
+            transparent 65%
+        ),
+        linear-gradient(135deg, #17130b, #050505 65%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 100px 20px 70px;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(212,175,55,.04),
+            transparent
+        );
+
+    pointer-events: none;
+}
+
+.hero-overlay {
+    position: relative;
+    z-index: 1;
+    max-width: 850px;
+}
+
+.edicao {
+    color: var(--dourado);
+
+    letter-spacing: 4px;
+    text-transform: uppercase;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-size: 65px;
+    line-height: 1.15;
+
+    margin: 25px 0;
+
+    color: #fff;
+}
+
+.hero h1 span {
+    color: var(--dourado);
+}
+
+.hero p {
+    font-size: 20px;
+    line-height: 1.8;
+
+    color: #ccc;
+
+    max-width: 700px;
+    margin: auto;
+}
+
+.btn-principal {
+    display: inline-block;
+
+    margin-top: 40px;
+
+    padding: 16px 42px;
+
+    background: var(--dourado);
+    color: #000;
+
+    font-weight: 700;
+
+    border-radius: 50px;
+
+    transition: .35s;
+}
+
+.btn-principal:hover {
+    transform: translateY(-5px);
+    background: var(--dourado-claro);
+}
+
+/* ==========================================
+APRESENTAÇÃO
+========================================== */
+
+.apresentacao {
+    padding: 100px 8%;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 70px;
+
+    align-items: center;
+}
+
+.apresentacao-texto h2 {
+    font-size: 42px;
+    line-height: 1.3;
+
+    margin-bottom: 25px;
+}
+
+.apresentacao-texto h2 span {
+    color: var(--dourado);
+}
+
+.apresentacao-texto p {
+    color: var(--texto);
+
+    font-size: 17px;
+    line-height: 1.9;
+
+    margin-bottom: 20px;
+}
+
+.apresentacao-imagem {
+    min-height: 350px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 20px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(212,175,55,.12),
+            transparent 70%
+        ),
+        #111;
+
+    border: 1px solid #252525;
+}
+
+.apresentacao-imagem .simbolo {
+    font-size: 100px;
+    color: var(--dourado);
+}
+
+/* ==========================================
+DESTAQUES
+========================================== */
+
+.destaques {
+    padding: 0 8% 80px;
+}
+
+.destaques-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.destaque-item {
+    padding: 35px 25px;
+
+    background: #111;
+
+    border: 1px solid #252525;
+    border-radius: 16px;
+
+    text-align: center;
+
+    transition: .3s;
+}
+
+.destaque-item:hover {
+    border-color: var(--dourado);
+    transform: translateY(-6px);
+}
+
+.destaque-item .icone {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.destaque-item h3 {
+    color: var(--dourado);
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.destaque-item p {
+    color: #bbb;
+    line-height: 1.7;
+}
+
+/* ==========================================
+TÍTULOS DAS SEÇÕES
+========================================== */
+
+section h2 {
+    text-align: center;
+}
+
+section h2 span {
+    color: var(--dourado);
+}
+
+.subtitulo {
+    max-width: 750px;
+
+    margin: 20px auto 55px;
+
+    text-align: center;
+
+    color: #aaa;
+
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* ==========================================
+COLEÇÃO
+========================================== */
+
+.colecao {
+    padding: 100px 8%;
+
+    background: #0c0c0c;
+}
+
+.colecao h2 {
+    font-size: 44px;
+}
+
+.contador-colecao {
+    display: flex;
+    justify-content: center;
+
+    margin-bottom: 25px;
+}
+
+.contador-colecao span {
+    color: var(--dourado);
+
+    border: 1px solid rgba(212,175,55,.4);
+
+    padding: 9px 22px;
+
+    border-radius: 50px;
+
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* ==========================================
+GRID DE CARDS
+========================================== */
+
+.grid-cards {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 30px;
+
+    width: 100%;
+}
+
+/* ==========================================
+CARD
+========================================== */
+
+.card-camiseta {
+    background: linear-gradient(180deg, #171717, #0c0c0c);
+
+    border: 1px solid #262626;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    transition: .35s;
+
+    box-shadow: 0 12px 30px rgba(0,0,0,.35);
+}
+
+.card-camiseta:hover {
+    transform: translateY(-9px);
+
+    border-color: var(--dourado);
+
+    box-shadow: 0 20px 45px rgba(212,175,55,.14);
+}
+
+/* ==========================================
+IMAGEM DO CARD
+========================================== */
+
+.card-imagem {
+    position: relative;
+
+    width: 100%;
+
+    aspect-ratio: 1 / 1;
+
+    overflow: hidden;
+
+    background: #f5f5f5;
+}
+
+.card-imagem img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    transition: transform .5s;
+}
+
+.card-camiseta:hover .card-imagem img {
+    transform: scale(1.04);
+}
+
+/* ==========================================
+SELO
+========================================== */
+
+.numero {
+    position: absolute;
+
+    top: 15px;
+    left: 15px;
+
+    z-index: 2;
+
+    background: var(--dourado);
+    color: #000;
+
+    padding: 7px 13px;
+
+    border-radius: 50px;
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* ==========================================
+INFORMAÇÕES
+========================================== */
+
+.card-info {
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+}
+
+.card-info h3 {
+    font-size: 23px;
+
+    color: #fff;
+
+    margin-bottom: 12px;
+
+    line-height: 1.35;
+}
+
+.categoria {
+    color: var(--dourado);
+
+    font-size: 12px;
+
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+
+    margin-bottom: 18px;
+
+    font-weight: 600;
+}
+
+.card-info p {
+    color: #bbb;
+
+    font-size: 14px;
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+
+    flex: 1;
+}
+
+/* ==========================================
+PREÇO
+========================================== */
+
+.preco {
+    display: block;
+
+    color: var(--dourado);
+
+    font-size: 29px;
+    font-weight: 700;
+
+    margin-bottom: 22px;
+}
+
+/* ==========================================
+BOTÃO DO CARD
+========================================== */
+
+.btn-card {
+    display: block;
+
+    width: 100%;
+
+    padding: 14px;
+
+    background: var(--dourado);
+    color: #000;
+
+    border-radius: 50px;
+
+    text-align: center;
+
+    font-weight: 700;
+
+    transition: .35s;
+}
+
+.btn-card:hover {
+    background: var(--dourado-claro);
+
+    transform: translateY(-3px);
+}
+
+/* ==========================================
+CHAMADA FINAL
+========================================== */
+
+.cta-final {
+    padding: 110px 8%;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(212,175,55,.12),
+            transparent 70%
+        ),
+        #080808;
+}
+
+.cta-final h2 {
+    font-size: 44px;
+    margin-bottom: 25px;
+}
+
+.cta-final p {
+    color: #ccc;
+
+    font-size: 18px;
+    line-height: 1.8;
+
+    max-width: 750px;
+
+    margin: auto;
+}
+
+/* ==========================================
+FOOTER
+========================================== */
+
+footer {
+    padding: 60px 20px;
+
+    text-align: center;
+
+    border-top: 1px solid #222;
+
+    background: #000;
+}
+
+.footer-logo {
+    height: 90px;
+
+    width: auto;
+
+    margin: 0 auto 30px;
+}
+
+.social-icons {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    margin-bottom: 30px;
+}
+
+.social-icons a {
+    transition: .3s;
+}
+
+.social-icons a:hover {
+    transform: translateY(-5px);
+}
+
+.social-icons img {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+}
+
+footer p {
+    color: #888;
+    line-height: 1.8;
+}
+
+/* ==========================================
+SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #080808;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--dourado);
+    border-radius: 30px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--dourado-claro);
+}
+
+/* ==========================================
+RESPONSIVO - TABLET
+========================================== */
+
+@media (max-width: 992px) {
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .apresentacao {
+        grid-template-columns: 1fr;
+        gap: 40px;
+
+        padding: 80px 5%;
+    }
+
+    .apresentacao-texto {
+        text-align: center;
+    }
+
+    .grid-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .destaques-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* ==========================================
+RESPONSIVO - MOBILE
+========================================== */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 15px;
+    }
+
+    .hero {
+        min-height: 70vh;
+        padding: 110px 20px 60px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .edicao {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .apresentacao {
+        padding: 70px 20px;
+    }
+
+    .apresentacao-texto h2 {
+        font-size: 32px;
+    }
+
+    .apresentacao-texto p {
+        font-size: 15px;
+    }
+
+    .apresentacao-imagem {
+        min-height: 230px;
+    }
+
+    .destaques {
+        padding: 0 20px 60px;
+    }
+
+    .colecao {
+        padding: 75px 20px;
+    }
+
+    .colecao h2 {
+        font-size: 34px;
+    }
+
+    .subtitulo {
+        font-size: 14px;
+        margin-bottom: 40px;
+    }
+
+    .grid-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .card-info {
+        padding: 16px;
+    }
+
+    .card-info h3 {
+        font-size: 17px;
+    }
+
+    .categoria {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .card-info p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .preco {
+        font-size: 23px;
+    }
+
+    .btn-card {
+        font-size: 12px;
+        padding: 12px 8px;
+    }
+
+    .numero {
+        top: 9px;
+        left: 9px;
+        padding: 5px 9px;
+        font-size: 10px;
+    }
+
+    .cta-final {
+        padding: 80px 20px;
+    }
+
+    .cta-final h2 {
+        font-size: 32px;
+    }
+
+    .cta-final p {
+        font-size: 15px;
+    }
+
+}
+
+/* ==========================================
+RESPONSIVO - CELULARES PEQUENOS
+========================================== */
+
+@media (max-width: 380px) {
+
+    .grid-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .card-info h3 {
+        font-size: 21px;
+    }
+
+    .card-info p {
+        font-size: 14px;
+    }
+
+    .btn-card {
+        font-size: 14px;
+    }
+
+}
+
+
+/* ==========================================
+   ENFEITES NATALINOS NA NAVBAR
+========================================== */
+
+.navbar-natal {
+    position: relative;
+}
+
+/* Bolinhas de Natal */
+.navbar-natal::before {
+    content: "";
+    position: absolute;
+
+    top: -13px;
+    left: 12%;
+
+    width: 11px;
+    height: 11px;
+
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle at 30% 30%,
+        #fff0b3,
+        #d4af37 45%,
+        #8b6508
+    );
+
+    box-shadow:
+        90px 5px 0 -1px #b51f2b,
+        180px 0 0 -1px #d4af37,
+        270px 6px 0 -1px #b51f2b;
+
+    z-index: 5;
+}
+
+/* Pequenos fios dos enfeites */
+.navbar-natal::after {
+    content: "";
+    position: absolute;
+
+    top: -23px;
+    left: calc(12% + 5px);
+
+    width: 1px;
+    height: 11px;
+
+    background: #d4af37;
+
+    box-shadow:
+        90px 5px 0 #d4af37,
+        180px 0 0 #d4af37,
+        270px 6px 0 #d4af37;
+
+    z-index: 5;
+}
+
+
+/* ==========================================
+   AJUSTES MOBILE
+========================================== */
+
+@media (max-width: 768px) {
+
+    .navbar-natal::before {
+        top: -9px;
+        left: 8%;
+
+        width: 8px;
+        height: 8px;
+
+        box-shadow:
+            65px 3px 0 -1px #b51f2b,
+            130px 0 0 -1px #d4af37;
+    }
+
+    .navbar-natal::after {
+        top: -17px;
+        left: calc(8% + 4px);
+
+        height: 8px;
+
+        box-shadow:
+            65px 3px 0 #d4af37,
+            130px 0 0 #d4af37;
+    }
+
+}
+
+/* ==========================================
+   AJUSTE DA LOGO - MOBILE NATAL
+========================================== */
+
+@media (max-width: 768px) {
+
+    .logo img {
+        position: relative;
+        top: -18px !important;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- =======================================
+HEADER
+======================================= -->
+
+<header>
+
+    <div class="logo">
+
+        <a href="/index.html">
+
+            <img
+                src="/assets/icons/logo-og-natal-transparente.png"
+                alt="OG Criativo"
+            >
+
+        </a>
+
+    </div>
+
+    <nav class="navbar-natal">
+
+    <ul>
+
+        <li>
+            <a href="/index.html">Início</a>
+        </li>
+
+        <li>
+            <a href="#colecao">Coleção</a>
+        </li>
+
+        <li>
+            <a href="#sobre">Sobre a coleção</a>
+        </li>
+
+    </ul>
+
+</nav>
+
+</header>
+
+<!-- =======================================
+HERO
+======================================= -->
+
+<section class="hero">
+
+    <div class="hero-overlay">
+
+        <span class="edicao">
+
+            OG CRIATIVO • COLEÇÃO EXCLUSIVA
+
+        </span>
+
+        <h1>
+
+            Vestindo <span>a Palavra</span>
+
+        </h1>
+
+        <p>
+
+            Vista sua fé. Compartilhe a Palavra.
+
+            Camisetas inspiradas nas Escrituras,
+            com mensagens que expressam fé,
+            esperança e amor.
+
+        </p>
+
+        <a href="#colecao" class="btn-principal">
+
+            Conheça a Coleção
+
+        </a>
+
+    </div>
+
+</section>
+
+<!-- =======================================
+APRESENTAÇÃO
+======================================= -->
+
+<section class="apresentacao" id="sobre">
+
+    <div class="apresentacao-texto">
+
+        <h2>
+
+            A fé que você carrega.
+            <span>A mensagem que você transmite.</span>
+
+        </h2>
+
+        <p>
+
+            A coleção <strong>Vestindo a Palavra</strong>
+            nasceu para transformar mensagens de fé
+            em estampas que acompanham você em todos
+            os momentos.
+
+        </p>
+
+        <p>
+
+            São camisetas inspiradas em versículos
+            bíblicos, passagens das Escrituras e
+            mensagens cristãs, com artes que vão
+            desde frases marcantes até ilustrações
+            especiais.
+
+        </p>
+
+        <p>
+
+            Mais do que vestir uma camiseta,
+            é uma maneira de expressar aquilo
+            em que você acredita.
+
+        </p>
+
+    </div>
+
+    <div class="apresentacao-imagem">
+
+        <div class="simbolo">
+
+            ✝
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =======================================
+DESTAQUES
+======================================= -->
+
+<section class="destaques">
+
+    <div class="destaques-grid">
+
+        <div class="destaque-item">
+
+            <div class="icone">📖</div>
+
+            <h3>Inspiradas na Palavra</h3>
+
+            <p>
+
+                Mensagens e referências bíblicas
+                que inspiram e fortalecem a fé.
+
+            </p>
+
+        </div>
+
+        <div class="destaque-item">
+
+            <div class="icone">✝</div>
+
+            <h3>Estampas Exclusivas</h3>
+
+            <p>
+
+                Modelos com frases e ilustrações
+                para diferentes estilos.
+
+            </p>
+
+        </div>
+
+        <div class="destaque-item">
+
+            <div class="icone">❤️</div>
+
+            <h3>Vista sua Fé</h3>
+
+            <p>
+
+                Leve uma mensagem de fé,
+                esperança e amor por onde passar.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =======================================
+COLEÇÃO
+======================================= -->
+
+<section class="colecao" id="colecao">
+
+    <h2>
+
+        Nossa <span>Coleção</span>
+
+    </h2>
+
+    <p class="subtitulo">
+
+        Conheça os modelos da coleção Vestindo a Palavra.
+
+        Escolha sua estampa favorita e leve
+        uma mensagem de fé com você.
+
+    </p>
+
+    <div class="contador-colecao">
+
+        <span>18 modelos exclusivos</span>
+
+    </div>
+
+    <div class="grid-cards">
+
+        <!-- =================================
+        001 - 99 NÃO É 100
+        ================================== -->
+
+        <div class="card-camiseta">
+
+            <div class="card-imagem">
+
+                <span class="numero">#001</span>
+
+                <img
+                    src="/assets/img-produtos/vestindo-a-palavra/99-nao-e-100.jpg"
+                    alt="Camiseta 99 não é 100"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="card-info">
+
+                <h3>99 Não é 100</h3>
+
+                <span class="categoria">Mensagem de Fé</span>
+
+                <p>
+
+                    Uma estampa que lembra a importância
+                    de cada vida e do amor que não desiste
+                    de procurar quem está distante.
+
+                </p>
+
+                <span class="preco">R$ 69,90</span>
+
+                <a
+                    href="https://wa.me/5539992462007?text=Olá! Quero a camiseta 99 Não é 100 da coleção Vestindo a Palavra."
+                    class="btn-card"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    Quero essa camiseta
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- =================================
+        002 - 99 NÃO É 100 ILUSTRADA
+        ================================== -->
+
+        <div class="card-camiseta">
+
+            <div class="card-imagem">
+
+                <span class="numero">#002</span>
+
+                <img
+                    src="/assets/img-produtos/vestindo-a-palavra/99-nao-e-100-imagem.jpg"
+                    alt="Camiseta 99 não é 100 ilustrada"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="card-info">
+
+                <h3>99 Não é 100 – Ilustrada</h3>
+
+                <span class="categoria">Frase + Ilustração</span>
+
+                <p>
+
+                    A mensagem das 99 e da que se perdeu,
+                    representada em uma ilustração
+                    especial de Jesus e suas ovelhas.
+
+                </p>
+
+                <span class="preco">R$ 69,90</span>
+
+                <a
+                    href="https://wa.me/5539992462007?text=Olá! Quero a camiseta 99 Não é 100 Ilustrada da coleção Vestindo a Palavra."
+                    class="btn-card"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    Quero essa camiseta
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- =================================
+        003 - APENAS UM TOQUE
+        ================================== -->
+
+        <div class="card-camiseta">
+
+            <div class="card-imagem">
+
+                <span class="numero">#003</span>
+
+                <img
+                    src="/assets/img-produtos/vestindo-a-palavra/apenas-um-toque.jpg"
+                    alt="Camiseta Apenas um Toque"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="card-info">
+
+                <h3>Apenas um Toque</h3>
+
+                <span class="categoria">Mensagem de Fé</span>
+
+                <p>
+
+                    Uma mensagem de fé que representa
+                    a confiança no poder de Jesus
+                    e na transformação que um encontro
+                    com Ele pode proporcionar.
+
+                </p>
+
+                <span class="preco">R$ 69,90</span>
+
+                <a
+                    href="https://wa.me/5539992462007?text=Olá! Quero a camiseta Apenas um Toque da coleção Vestindo a Palavra."
+                    class="btn-card"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    Quero essa camiseta
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- =================================
+        004 - APENAS UM TOQUE ILUSTRADA
+        ================================== -->
+
+        <div class="card-camiseta">
+
+            <div class="card-imagem">
+
+                <span class="numero">#004</span>
+
+                <img
+                    src="/assets/img-produtos/vestindo-a-palavra/apenas-um-toque-imagem.jpg"
+                    alt="Camiseta Apenas um Toque ilustrada"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="card-info">
+
+                <h3>Apenas um Toque – Ilustrada</h3>
+
+                <span class="categoria">Frase + Ilustração</span>
+
+                <p>
+
+                    Uma versão ilustrada de uma mensagem
+                    sobre fé, confiança e a busca
+                    pela presença de Jesus.
+
+                </p>
+
+                <span class="preco">R$ 69,90</span>
+
+                <a
+                    href="https://wa.me/5539992462007?text=Olá! Quero a camiseta Apenas um Toque Ilustrada da coleção Vestindo a Palavra."
+                    class="btn-card"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    Quero essa camiseta
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- =================================
+        005 - ATÉ A ETERNIDADE
+        ================================== -->
+
+        <div class="card-camiseta">
+
+            <div class="card-imagem">
+
+                <span class="numero">#005</span>
+
+                <img
+                    src="/assets/img-produtos/vestindo-a-palavra/ate-a-eternidade.jpg"
+                    alt="Camiseta Até a Eternidade"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="card-info">
+
+                <h3>Até a Eternidade</h3>
+
+                <span class="categoria">Mensagem de Fé</span>
+
+                <p>
+
+                    Uma mensagem que une esperança,
+                    amor e eternidade. Uma declaração
+                    para quem acredita que as melhores
+                    histórias não têm fim.
+
+                </p>
+
+                <span class="preco">R$ 69,90</span>
+
+                <a
+                    href="https://wa.me/5539992462007?text=Olá! Quero a camiseta Até a Eternidade da coleção Vestindo a Palavra."
+                    class="btn-card"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    Quero essa camiseta
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- =================================
+        006 - COMIGO ESTÁ
+        ================================== -->
+
+        <div class="card-camiseta">
+
+            <div class="card-imagem">
+
+                <span class="numero">#006</span>
+
+                <img
+                    src="/assets/img-produtos/vestindo-a-palavra/comigo-esta.jpg"
+                    alt="Camiseta O Grande Eu Sou Comigo Está"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="card-info">
+
+                <h3>O Grande Eu Sou – Comigo Está</h3>
+
+                <span class="categoria">Mensagem de Fé</span>
+
+                <p>
+
+                    Uma declaração de confiança
+                    na presença de Deus, lembrando
+                    que Ele está conosco em todos
+                    os momentos.
+
+                </p>
+
+                <span class="preco">R$ 69,90</span>
+
+                <a
+                    href="https://wa.me/5539992462007?text=Olá! Quero a camiseta O Grande Eu Sou - Comigo Está da coleção Vestindo a Palavra."
+                    class="btn-card"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    Quero essa camiseta
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- =================================
+        007 - COMIGO ESTÁ ILUSTRADA
+        ================================== -->
+
+        <div class="card-camiseta">
+
+            <div class="card-imagem">
+
+                <span class="numero">#007</span>
+
+                <img
+                    src="/assets/img-produtos/vestindo-a-palavra/comigo-esta-imagem.jpg"
+                    alt="Camiseta O Grande Eu Sou Comigo Está ilustrada"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="card-info">
+
+                <h3>Comigo Está – Ilustrada</h3>
+
+                <span class="categoria">Frase + Ilustração</span>
+
+                <p>
+
+                    Uma versão ilustrada da mensagem
+                    O Grande Eu Sou – Comigo Está,
+                    expressando a segurança de caminhar
+                    na presença de Deus.
+
+                </p>
+
+                <span class="preco">R$ 69,90</span>
+
+                <a
+                    href="https://wa.me/5539992462007?text=Olá! Quero a camiseta Comigo Está Ilustrada da coleção Vestindo a Palavra."
+                    class="btn-card"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    Quero essa camiseta
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- =================================
+        008 - DESPERTA TU QUE DORMES
+        ================================== -->
+
+        <div class="card-camiseta">
+
+            <div class="card-imagem">
+
+                <span class="numero">#008</span>
+
+                <img
+                    src="/assets/img-produtos/vestindo-a-palavra/desperta-tu-que-dormes.jpg"
+                    alt="Camiseta Desperta Tu Que Dormes"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="card-info">
+
+                <h3>Desperta Tu Que Dormes</h3>
+
+                <span class="categoria">Referência Bíblica</span>
+
+                <p>
+
+                    Uma mensagem de despertar espiritual,
+                    fé e renovação para quem deseja
+                    viver com propósito.
+
+                </p>
+
+                <span class="preco">R$ 69,90</span>
+
+                <a
+                    href="https://wa.me/5539992462007?text=Olá! Quero a camiseta Desperta Tu Que Dormes da coleção Vestindo a Palavra."
+                    class="btn-card"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    Quero essa camiseta
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- =================================
+        009 - ELES PODEM, VOCÊ NÃO
+        ================================== -->
+
+        <div class="card-camiseta">
+
+            <div class="card-imagem">
+
+                <span class="numero">#009</span>
+
+                <img
+                    src="/assets/img-produtos/vestindo-a-palavra/eles-podem-vc-nao.jpg"
+                    alt="Camiseta Eles Podem, Você Não"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="card-info">
+
+                <h3>Eles Podem, Você Não!</h3>
+
+                <span class="categoria">Mensagem de Fé</span>
+
+                <p>
+
+                    Uma frase marcante que convida
+                    à reflexão sobre escolhas,
+                    convicções e fidelidade
+                    aos próprios princípios.
+
+                </p>
+
+                <span class="preco">R$ 69,90</span>
+
+                <a
+                    href="https://wa.me/5539992462007?text=Olá! Quero a camiseta Eles Podem, Você Não da coleção Vestindo a Palavra."
+                    class="btn-card"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    Quero essa camiseta
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- =================================
+        010 - EM CRISTO
+        ================================== -->
+
+        <div class="card-camiseta">
+
+            <div class="card-imagem">
+
+                <span class="numero">#010</span>
+
+                <img
+                    src="/assets/img-produtos/vestindo-a-palavra/em-cristo.jpg"
+                    alt="Camiseta Em Cristo o Futuro Já Está Garantido"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="card-info">
+
+                <h3>Em Cristo</h3>
+
+                <span class="categoria">Mensagem de Fé</span>
+
+                <p>
+
+                    Uma declaração de confiança
+                    no futuro e na certeza de que
+                    a caminhada com Cristo é guiada
+                    pela fé.
+
+                </p>
+
+                <span class="preco">R$ 69,90</span>
+
+                <a
+                    href="https://wa.me/5539992462007?text=Olá! Quero a camiseta Em Cristo da coleção Vestindo a Palavra."
+                    class="btn-card"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    Quero essa camiseta
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- =================================
+        011 - ESTOU NO MUNDO
+        ================================== -->
+
+        <div class="card-camiseta">
+
+            <div class="card-imagem">
+
+                <span class="numero">#011</span>
+
+                <img
+                    src="/assets/img-produtos/vestindo-a-palavra/estou-no-mundo-mas-nao-sou-do-mundo.jpg"
+                    alt="Camiseta Estou no Mundo Mas Não Sou do Mundo"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="card-info">
+
+                <h3>Estou no Mundo, Mas Não Sou do Mundo</h3>
+
+                <span class="categoria">Mensagem de Fé</span>
+
+                <p>
+
+                    Uma mensagem sobre identidade,
+                    propósito e a decisão de manter
+                    os valores da fé mesmo diante
+                    das influências do mundo.
+
+                </p>
+
+                <span class="preco">R$ 69,90</span>
+
+                <a
+                    href="https://wa.me/5539992462007?text=Olá! Quero a camiseta Estou no Mundo, Mas Não Sou do Mundo da coleção Vestindo a Palavra."
+                    class="btn-card"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    Quero essa camiseta
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- =================================
+        012 - FORTE E CORAJOSA
+        ================================== -->
+
+        <div class="card-camiseta">
+
+            <div class="card-imagem">
+
+                <span class="numero">#012</span>
+
+                <img
+                    src="/assets/img-produtos/vestindo-a-palavra/forte-%26-corajosa.jpg"
+                    alt="Camiseta Forte e Corajosa"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="card-info">
+
+                <h3>Forte & Corajosa</h3>
+
+                <span class="categoria">Mensagem de Fé</span>
+
+                <p>
+
+                    Uma mensagem de força, coragem
+                    e confiança para enfrentar
+                    os desafios com fé e determinação.
+
+                </p>
+
+                <span class="preco">R$ 69,90</span>
+
+                <a
+                    href="https://wa.me/5539992462007?text=Olá! Quero a camiseta Forte e Corajosa da coleção Vestindo a Palavra."
+                    class="btn-card"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    Quero essa camiseta
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- =================================
+        013 - HEBREUS 12.1
+        ================================== -->
+
+        <div class="card-camiseta">
+
+            <div class="card-imagem">
+
+                <span class="numero">#013</span>
+
+                <img
+                    src="/assets/img-produtos/vestindo-a-palavra/hebreus-12-1.jpg"
+                    alt="Camiseta Hebreus 12.1"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="card-info">
+
+                <h3>Hebreus 12:1</h3>
+
+                <span class="categoria">Referência Bíblica</span>
+
+                <p>
+
+                    Uma referência bíblica que inspira
+                    perseverança, disciplina e coragem
+                    para continuar a caminhada
+                    da fé.
+
+                </p>
+
+                <span class="preco">R$ 69,90</span>
+
+                <a
+                    href="https://wa.me/5539992462007?text=Olá! Quero a camiseta Hebreus 12:1 da coleção Vestindo a Palavra."
+                    class="btn-card"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    Quero essa camiseta
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- =================================
+        014 - LEÃO DE JUDÁ
+        ================================== -->
+
+        <div class="card-camiseta">
+
+            <div class="card-imagem">
+
+                <span class="numero">#014</span>
+
+                <img
+                    src="/assets/img-produtos/vestindo-a-palavra/leao-de-juda.jpg"
+                    alt="Camiseta Leão da Tribo de Judá"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="card-info">
+
+                <h3>Leão de Judá</h3>
+
+                <span class="categoria">Mensagem de Fé</span>
+
+                <p>
+
+                    Uma estampa que representa força,
+                    majestade e a soberania de Cristo,
+                    o Leão da tribo de Judá.
+
+                </p>
+
+                <span class="preco">R$ 69,90</span>
+
+                <a
+                    href="https://wa.me/5539992462007?text=Olá! Quero a camiseta Leão de Judá da coleção Vestindo a Palavra."
+                    class="btn-card"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    Quero essa camiseta
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- =================================
+        015 - O SANGUE DE JESUS
+        ================================== -->
+
+        <div class="card-camiseta">
+
+            <div class="card-imagem">
+
+                <span class="numero">#015</span>
+
+                <img
+                    src="/assets/img-produtos/vestindo-a-palavra/o-sangue-de-jesus-tem-poder.jpg"
+                    alt="Camiseta O Sangue de Jesus Tem Poder"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="card-info">
+
+                <h3>O Sangue de Jesus Tem Poder!</h3>
+
+                <span class="categoria">Mensagem de Fé</span>
+
+                <p>
+
+                    Uma declaração de fé que celebra
+                    o sacrifício de Jesus e o significado
+                    de sua obra para os cristãos.
+
+                </p>
+
+                <span class="preco">R$ 69,90</span>
+
+                <a
+                    href="https://wa.me/5539992462007?text=Olá! Quero a camiseta O Sangue de Jesus Tem Poder da coleção Vestindo a Palavra."
+                    class="btn-card"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    Quero essa camiseta
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- =================================
+        016 - PLIMPLIM DE JESUS
+        ================================== -->
+
+        <div class="card-camiseta">
+
+            <div class="card-imagem">
+
+                <span class="numero">#016</span>
+
+                <img
+                    src="/assets/img-produtos/vestindo-a-palavra/plimplim-de-jesus.jpg"
+                    alt="Camiseta Let's Go Plimplim de Jesus"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="card-info">
+
+                <h3>Let's Go Plimplim de Jesus</h3>
+
+                <span class="categoria">Estampa Criativa</span>
+
+                <p>
+
+                    Uma estampa descontraída e cheia
+                    de personalidade para quem gosta
+                    de expressar a fé com criatividade
+                    e bom humor.
+
+                </p>
+
+                <span class="preco">R$ 69,90</span>
+
+                <a
+                    href="https://wa.me/5539992462007?text=Olá! Quero a camiseta Let's Go Plimplim de Jesus da coleção Vestindo a Palavra."
+                    class="btn-card"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    Quero essa camiseta
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- =================================
+        017 - REVESTI-VOS
+        ================================== -->
+
+        <div class="card-camiseta">
+
+            <div class="card-imagem">
+
+                <span class="numero">#017</span>
+
+                <img
+                    src="/assets/img-produtos/vestindo-a-palavra/revesti-vos.jpg"
+                    alt="Camiseta Revesti-vos de Toda Armadura de Deus"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="card-info">
+
+                <h3>Revesti-vos</h3>
+
+                <span class="categoria">Referência Bíblica</span>
+
+                <p>
+
+                    Inspirada na armadura de Deus,
+                    uma mensagem sobre fé, proteção
+                    e firmeza diante dos desafios
+                    da vida.
+
+                </p>
+
+                <span class="preco">R$ 69,90</span>
+
+                <a
+                    href="https://wa.me/5539992462007?text=Olá! Quero a camiseta Revesti-vos da coleção Vestindo a Palavra."
+                    class="btn-card"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    Quero essa camiseta
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- =================================
+        018 - SALMOS 27.1
+        ================================== -->
+
+        <div class="card-camiseta">
+
+            <div class="card-imagem">
+
+                <span class="numero">#018</span>
+
+                <img
+                    src="/assets/img-produtos/vestindo-a-palavra/salmos-27-1.jpg"
+                    alt="Camiseta Salmos 27.1 De Quem Terei Medo"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="card-info">
+
+                <h3>Salmos 27:1</h3>
+
+                <span class="categoria">Referência Bíblica</span>
+
+                <p>
+
+                    Uma mensagem de confiança
+                    e coragem, inspirada na certeza
+                    de que Deus é luz, salvação
+                    e proteção.
+
+                </p>
+
+                <span class="preco">R$ 69,90</span>
+
+                <a
+                    href="https://wa.me/5539992462007?text=Olá! Quero a camiseta Salmos 27:1 da coleção Vestindo a Palavra."
+                    class="btn-card"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    Quero essa camiseta
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =======================================
+CTA FINAL
+======================================= -->
+
+<section class="cta-final">
+
+    <h2>
+
+        Vista sua fé.
+        <span>Compartilhe a Palavra.</span>
+
+    </h2>
+
+    <p>
+
+        Escolha sua estampa favorita e leve
+        uma mensagem de fé para todos os lugares.
+
+        A coleção Vestindo a Palavra espera por você!
+
+    </p>
+
+    <a
+        href="https://wa.me/5539992462007?text=Olá! Quero conhecer a coleção Vestindo a Palavra da OG Criativo."
+        class="btn-principal"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
+
+        Conheça nossa coleção
+
+    </a>
+
+</section>
+
+<!-- =======================================
+FOOTER
+======================================= -->
+
+<footer>
+
+    <img
+        src="/assets/icons/og-logo-transparente.png"
+        class="footer-logo"
+        alt="OG Criativo"
+    >
+
+    <div class="social-icons">
+
+        <a
+            href="https://wa.me/5539992462007"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+
+            <img
+                src="/assets/icons/icone-whatsapp-dourado.png"
+                alt="WhatsApp"
+            >
+
+        </a>
+
+        <a
+            href="https://www.instagram.com/ogcriativo/"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+
+            <img
+                src="/assets/icons/icone-instagram-dourado.webp"
+                alt="Instagram"
+            >
+
+        </a>
+
+        <a
+            href="https://facebook.com/ogcriativo"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+
+            <img
+                src="/assets/icons/icone-facebook-dourado.png"
+                alt="Facebook"
+            >
+
+        </a>
+
+    </div>
+
+    <p>
+
+        © OG Criativo<br>
+
+        Todos os direitos reservados.
+
+    </p>
+
+</footer>
+
+<script src="/js/script.js"></script>
+
+</body>
+
+</html>

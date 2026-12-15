@@ -47,6 +47,7 @@ document.querySelectorAll('.filtro-btn').forEach(btn => {
 // exibe tudo ao carregar
 filterProducts('todos');
 
+
 /* ======================================================
    4. CARROSSEL DE BANNERS
 ====================================================== */
@@ -60,9 +61,9 @@ document.addEventListener("DOMContentLoaded", function(){
     const slideAtivo = document.querySelector(".slide.active");
     const botao = document.querySelector(".banner-data-btn");
 
-    if (!slideAtivo || !botao) return;
+    if (!botao) return;
 
-    if (slideAtivo.classList.contains("banner-data")) {
+    if (slideAtivo && slideAtivo.classList.contains("banner-data")) {
       botao.style.display = "inline-block";
     } else {
       botao.style.display = "none";
@@ -79,6 +80,12 @@ document.addEventListener("DOMContentLoaded", function(){
 
 
   /* ======================================================
+     VERIFICAÇÃO DOS ELEMENTOS
+  ====================================================== */
+  if (!slides.length || !carousel) return;
+
+
+  /* ======================================================
      VARIÁVEIS DE CONTROLE
   ====================================================== */
   let currentSlide = 0;
@@ -86,20 +93,27 @@ document.addEventListener("DOMContentLoaded", function(){
 
 
   /* ======================================================
-     INICIALIZAÇÃO DO CARROSSEL (🔥 CORREÇÃO PRINCIPAL)
+     INICIALIZAÇÃO DO CARROSSEL
   ====================================================== */
   function initCarousel() {
-    slides.forEach((slide, index) => {
+
+    slides.forEach(slide => {
       slide.classList.remove("active");
-      indicators[index].classList.remove("active");
+    });
+
+    indicators.forEach(indicator => {
+      indicator.classList.remove("active");
     });
 
     slides[0].classList.add("active");
-    indicators[0].classList.add("active");
+
+    if (indicators[0]) {
+      indicators[0].classList.add("active");
+    }
 
     currentSlide = 0;
 
-    controlarBotaoBannerData(); // garante botão correto no load
+    controlarBotaoBannerData();
   }
 
 
@@ -108,13 +122,19 @@ document.addEventListener("DOMContentLoaded", function(){
   ====================================================== */
   function showSlide(index){
 
-    slides.forEach((slide,i)=>{
+    slides.forEach((slide, i) => {
       slide.classList.remove("active");
-      indicators[i].classList.remove("active");
+
+      if (indicators[i]) {
+        indicators[i].classList.remove("active");
+      }
     });
 
     slides[index].classList.add("active");
-    indicators[index].classList.add("active");
+
+    if (indicators[index]) {
+      indicators[index].classList.add("active");
+    }
 
     currentSlide = index;
 
@@ -141,6 +161,7 @@ document.addEventListener("DOMContentLoaded", function(){
      INICIAR AUTOPLAY
   ====================================================== */
   function startCarousel(){
+    clearInterval(autoPlay);
     autoPlay = setInterval(nextSlide, 7000);
   }
 
@@ -157,9 +178,17 @@ document.addEventListener("DOMContentLoaded", function(){
      CLIQUE NOS INDICADORES
   ====================================================== */
   indicators.forEach((indicator, index) => {
+
     indicator.addEventListener("click", function(){
+
+      if (index >= slides.length) return;
+
       showSlide(index);
+
+      startCarousel();
+
     });
+
   });
 
 
@@ -171,12 +200,13 @@ document.addEventListener("DOMContentLoaded", function(){
 
 
   /* ======================================================
-     INICIALIZAÇÃO FINAL (ORDEM CORRETA)
+     INICIALIZAÇÃO FINAL
   ====================================================== */
-  initCarousel();   // 🔥 resolve seu problema
-  startCarousel();  // inicia depois de tudo pronto
+  initCarousel();
+  startCarousel();
 
 });
+
 
 
 
